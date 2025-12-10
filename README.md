@@ -1,50 +1,71 @@
-# Welcome to your Expo app 👋
+# Samudra Sathi 🌊
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Samudra Sathi** is a comprehensive mobile application designed to ensure the safety and well-being of coastal communities and fishermen. The app acts as a vital companion ("Sathi"), providing real-time situational awareness, hazard alerts, and disaster management resources.
 
-## Get started
+## 🚀 Features
 
-1. Install dependencies
+### 📊 Live Situational Dashboard
+- **Active Warnings**: Get instant notifications about active coastal flood warnings and other marine hazards.
+- **Weather Updates**: Stay informed with real-time weather conditions relevant to coastal areas.
+- **Mock & Live Location**: Automatic switching between mock location (for testing) and live GPS tracking for precise alerts.
 
+### 🗺️ Interactive Safety Map
+- **Hazard Visualization**: View high-risk zones, such as "High Waves", "Coastal Flooding", and "Debris," directly on the map.
+- **Safe Zones**: Locate nearest relief camps, shelters, and medical aid stations.
+- **User Tracking**: Real-time user location tracking to provide context-aware alerts.
+
+### 📢 Incident Reporting
+- **Community Driven**: Users can report new hazards to warn others in the community.
+- **Rich Data**: Reports include hazard type (e.g., Tsunami, Cyclone, Oil Spill), description, precise location, and photos.
+- **Offline Mode**: Submit reports even without internet connectivity; data syncs automatically when online.
+
+### 📚 Knowledge Hub
+- **Disaster Guides**: Access educational resources on how to handle various emergencies like Cyclones, Coastal Floods, and Marine Life safety.
+- **Visual Aids**: easy-to-understand guides with illustrations.
+
+### 📡 Community Feed
+- **Live Updates**: See a feed of hazard reports submitted by other users nearby.
+- **Distance Aware**: Reports show the distance from your current location.
+
+## 🛠️ Technology Stack
+
+- **Frontend**: [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/)
+- **Routing**: [Expo Router](https://docs.expo.dev/router/introduction/)
+- **Maps**: `react-native-maps` for interactive mapping.
+- **HTTP Client**: `axios` for API integration.
+- **Styling**: Custom styling with `StyleSheet`.
+
+## 📱 Installation & Setup
+
+1. **Prerequisites**
+   - Node.js (v18 or newer)
+   - npm or yarn
+   - [Expo Go](https://expo.dev/go) app on your mobile device (or an Android/iOS emulator).
+
+2. **Clone the Repository**
+   ```bash
+   git clone <repository-url>
+   cd samudra-sathi-app
+   ```
+
+3. **Install Dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+4. **Start the Application**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+5. **Run on Device**
+   - Scan the QR code with the **Expo Go** app (Android) or Camera (iOS).
+   - Press `a` to run on Android Emulator.
+   - Press `i` to run on iOS Simulator.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🤝 Contributing
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Contributions are welcome! Please fork the repository and submit a pull request for any enhancements or bug fixes.
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+*Stay Safe, Stay Informed with Samudra Sathi.*
